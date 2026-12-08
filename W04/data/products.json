@@ -1,0 +1,22 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Keyboard",
+      "price": 450,
+      "stock": 3
+    },
+    {
+      "id": 2,
+      "title": "Mouse",
+      "price": 250,
+      "stock": 5
+    },
+    {
+      "id": 3,
+      "title": "Monitor",
+      "price": 3500,
+      "stock": 2
+    }
+  ]
+}
