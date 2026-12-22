@@ -106,7 +106,9 @@ function fieldError(array $errors, string $key): string
 
 <body>
     <main>
-        <h1>ลงทะเบียนเข้าร่วมกิจกรรมอบรม</h1>
+        <div class="title-banner">
+            <h1>ลงทะเบียนเข้าร่วมกิจกรรมอบรม</h1>
+        </div>
         <div class="grid">
             <form class="card" action="index.php" method="post" novalidate>
                 <label for="applicant_id">รหัสผู้สมัคร</label>
@@ -169,6 +171,10 @@ function fieldError(array $errors, string $key): string
             </section>
         </div>
     </main>
+    <footer>
+        เครื่องมือ Generative AI ที่ใช้ Claude (Claude Code)<br>
+        ใช้ช่วยวิเคราะห์ใบงานและเขียนโค้ด โดยผู้พัฒนาได้ตรวจสอบ ทดสอบ และทำความเข้าใจโค้ดทุกส่วนด้วยตนเองแล้ว
+    </footer>
 </body>
 
 </html>
